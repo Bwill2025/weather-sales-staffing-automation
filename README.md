@@ -1,7 +1,7 @@
 # Automation of Weather-Based Sales and Staffing Decisions
 
 **TripleTen AI Automation | Project 5**
-**Tools:** Make.com, Schedule trigger, OpenWeather API, Gemini, Gmail
+**Tools:** Zapier (Schedule by Zapier, Webhooks by Zapier), OpenWeather API, Google AI Studio (Gemini), Gmail
 
 ## Problem
 
@@ -9,11 +9,13 @@ Miami's coastal weather changes quickly and directly affects kiosk sales. The ma
 
 ## Solution
 
-A four-step automation that sends the manager a ready-made plan every morning.
+A four-step Zapier automation that sends the manager a ready-made plan every morning.
 
-1. **Schedule (7:00 AM daily):** starts the workflow with no manual action.
-2. **OpenWeather API:** fetches Miami's real-time temperature and weather description.
-3. **Gemini:** turns the weather data into a product focus, a staffing suggestion, and two short promo messages for the day.
+![Zapier workflow diagram](screenshots/workflow-diagram.png)
+
+1. **Schedule by Zapier (7:00 AM daily):** starts the workflow with no manual action.
+2. **Webhooks by Zapier (OpenWeather API):** a custom request fetches Miami's real-time temperature and weather description.
+3. **Google AI Studio (Gemini):** turns the weather data into a product focus, a staffing suggestion, and two short promo messages for the day.
 4. **Gmail:** delivers it all as an easy-to-read morning email.
 
 ## Benefits
